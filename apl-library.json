@@ -1,0 +1,20 @@
+{
+  "name": "perky",
+  "package": "perky",
+  "version": "1.0.0",
+  "title": "مكتبة perky للغة APL",
+  "description": "مكتبة perky للغة APL. كلمات عربية للغة APL تلف حزمة perky.",
+  "entry": "perky_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "perky"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "perky"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-perky"
+}
